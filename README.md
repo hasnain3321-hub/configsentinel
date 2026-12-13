@@ -74,3 +74,26 @@ Syed Muhammad Hasnain Abbas Naqvi
 
 100 Days DevOps Academy
 Day 37 - DevSecOps with AI Assistance
+
+## Security Dashboard
+
+A professional Nginx dashboard generated using Python
+and actual Trivy JSON security reports.
+
+Features:
+- Before and after security analytics
+- Infrastructure security findings registry
+- AI-assisted remediation verification
+- Historical Jenkins pipeline results
+- Docker image vulnerability scanning
+
+## Verified Results
+
+- Initial HIGH findings: 12
+- Remaining HIGH/CRITICAL findings: 0
+- Detected findings reduction: 100%
+- Local security tests: 3/3 passed
+- Jenkins pipeline: SUCCESS
+
+The dashboard represents a historical audit snapshot,
+not live infrastructure monitoring.

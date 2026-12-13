@@ -1,0 +1,9 @@
+.git
+reports
+docs
+configs
+scripts
+Jenkinsfile
+.env
+*.pem
+*.key
